@@ -1,5 +1,15 @@
-Welcome to the habiticaApp wiki!
+# Welcome to the habiticaApp wiki!
 
-To download the .dmg image, and install - click [here](https://github.com/elantrian/habiticaApp/raw/master/Habitica.dmg)
+<a href="https://elantrian.github.io/habiticaApp/"><img src="https://github.com/elantrian/habiticaApp/raw/master/habitica.png" width="300"></a>
 
-To see the most updated version of the README file - click [here](https://github.com/elantrian/habiticaApp/blob/master/README.md)
+
+
+<b>Visit our [homepage](https://elantrian.github.io/habiticaApp/)</b>
+
+To <b>install</b>, [download the .dmg image](https://github.com/elantrian/habiticaApp/raw/master/Habitica.dmg)
+
+----
+
+For <b>support</b>, submit an issue [here](https://github.com/elantrian/habiticaApp/issues)
+
+Or find the most updated version of the README file [here](https://github.com/elantrian/habiticaApp/blob/master/README.md)
